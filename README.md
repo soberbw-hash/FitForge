@@ -2,7 +2,7 @@
 
 家里只有一对哑铃，不知道怎么排一周？选一个现成模板，换掉做不了的动作，把每天的组次和演示导出到手机。**离线可用，不用注册。**
 
-[下载完整项目](https://github.com/soberbw-hash/FitForge/archive/refs/heads/main.zip) · [看动作库](#screens) · [数据与许可](#data)
+[下载完整项目](https://github.com/soberbw/FitForge/archive/refs/heads/main.zip) · [看动作库](#screens) · [数据与许可](#data)
 
 下载后先解压，双击 **`fitforge.html`**。把旁边的 `gifs/` 一起保留，否则部分动作只能看到静态图。`index.html` 是开发模板，不是离线成品。
 
